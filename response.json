@@ -1,0 +1,147 @@
+{
+  "id_data": {
+    "patient_name": "JOHN MICHAEL SMITH",
+    "dob": "15-MAR-1985",
+    "id_number": "ID-987-654-321",
+    "policy_number": null
+  },
+  "discharge_data": {
+    "diagnosis": "Community Acquired Pneumonia (CAP)",
+    "admission_date": "January 20, 2025",
+    "discharge_date": "January 25, 2025",
+    "doctor_name": "Dr. Sarah Johnson, MD"
+  },
+  "bill_data": {
+    "items": [
+      {
+        "name": "Room Charges - Semi-Private (5 days)",
+        "cost": 1000.0
+      },
+      {
+        "name": "Admission Fee",
+        "cost": 150.0
+      },
+      {
+        "name": "Emergency Room Services",
+        "cost": 500.0
+      },
+      {
+        "name": "Physician Consultation - Dr. Sarah Johnson",
+        "cost": 750.0
+      },
+      {
+        "name": "Chest X-Ray",
+        "cost": 240.0
+      },
+      {
+        "name": "CT Scan - Chest",
+        "cost": 800.0
+      },
+      {
+        "name": "Complete Blood Count (CBC)",
+        "cost": 135.0
+      },
+      {
+        "name": "Blood Culture Test",
+        "cost": 160.0
+      },
+      {
+        "name": "Arterial Blood Gas Analysis",
+        "cost": 95.0
+      },
+      {
+        "name": "IV Fluids - Normal Saline",
+        "cost": 250.0
+      },
+      {
+        "name": "Injection - Ceftriaxone 1g",
+        "cost": 150.0
+      },
+      {
+        "name": "Injection - Paracetamol",
+        "cost": 48.0
+      },
+      {
+        "name": "Nebulization Treatment",
+        "cost": 140.0
+      },
+      {
+        "name": "Oxygen Therapy (per hour)",
+        "cost": 240.0
+      },
+      {
+        "name": "Nursing Care (per day)",
+        "cost": 500.0
+      },
+      {
+        "name": "ICU Monitoring Equipment",
+        "cost": 400.0
+      },
+      {
+        "name": "Physiotherapy Session",
+        "cost": 180.0
+      },
+      {
+        "name": "Medical Supplies & Consumables",
+        "cost": 250.0
+      },
+      {
+        "name": "Laboratory Processing Fee",
+        "cost": 75.0
+      },
+      {
+        "name": "Pharmacy Dispensing Fee",
+        "cost": 50.0
+      },
+      {
+        "name": "Amoxicillin 500mg Capsules",
+        "cost": 31.5
+      },
+      {
+        "name": "Acetaminophen 500mg Tablets",
+        "cost": 16.0
+      },
+      {
+        "name": "Cetirizine 10mg Tablets",
+        "cost": 9.0
+      },
+      {
+        "name": "Omeprazole 20mg Capsules",
+        "cost": 16.8
+      },
+      {
+        "name": "Albuterol Inhaler",
+        "cost": 35.0
+      },
+      {
+        "name": "Vitamin D3 1000 IU",
+        "cost": 12.0
+      },
+      {
+        "name": "Probiotic Capsules",
+        "cost": 25.5
+      },
+      {
+        "name": "Saline Nasal Spray",
+        "cost": 8.5
+      },
+      {
+        "name": "Antiseptic Mouthwash 250ml",
+        "cost": 12.0
+      },
+      {
+        "name": "Digital Thermometer",
+        "cost": 15.0
+      },
+      {
+        "name": "Medication Counseling",
+        "cost": 25.0
+      },
+      {
+        "name": "Home Delivery Service",
+        "cost": 10.0
+      }
+    ],
+    "total": 6625.0
+  }
+}
