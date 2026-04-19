@@ -1,7 +1,7 @@
 import requests
 import json
 import os
-
+ 
 # Configuration
 URL = "http://127.0.0.1:8000/api/process"
 FILE_PATH = "final_image_protected.pdf"
